@@ -9,4 +9,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Mutaib-07/leetcode/tree/master/1480-running-sum-of-1d-array) |
+## Math
+|  |
+| ------- |
+| [2469-convert-the-temperature](https://github.com/Mutaib-07/leetcode/tree/master/2469-convert-the-temperature) |
 <!---LeetCode Topics End-->
